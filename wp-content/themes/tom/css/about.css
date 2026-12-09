@@ -1,0 +1,252 @@
+/* :root{
+    --ochre-light:#DAC24B;
+    --ocre: #BB9236;
+    --brown: #866026;
+    --grey: #4E483A;
+    --white: white;
+} */
+
+/* body{
+    margin:0;
+    font-family: 'Raleway', sans-serif;
+    color:var(--grey);
+} */
+
+body {
+    color: blue;
+}
+
+.blockvisual {
+    margin-top: 5vh;
+}
+
+/*Estilos de Text*/
+h2.title-overlay,
+h2.tit-section {
+    font-size: clamp(1.5em, 2vmax, 5em);
+    line-height: 115%;
+    font-weight: 400;
+    margin: 0;
+    padding: 1.5vw;
+}
+
+p.section,
+.section li,
+h5.name,
+a.social {
+    line-height: 170%;
+    font-weight: 400;
+    font-size: clamp(.9em, 1vmax, 2em);
+    margin: 0;
+}
+
+h5.name {
+    text-align: right;
+    padding-right: 2vw;
+}
+
+h2.tit-section {
+    padding-left: 0;
+    transition: letter-spacing 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tit-section:hover {
+    color: var(--ocre);
+    letter-spacing: 0.2em;
+    font-weight: 400;
+}
+
+.section h6 {
+    font-size: clamp(1em, 1vmax, 2em);
+    line-height: 115%;
+    font-weight: 400;
+    margin: 0;
+    font-style: italic;
+    color: var(--brown);
+}
+
+a {
+    text-decoration: none;
+    color: var(--grey);
+    transition: letter-spacing 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a.social:hover {
+    color: var(--ocre);
+    letter-spacing: 0.1em;
+    font-weight: 400;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.wrapper {
+    box-sizing: border-box;
+    display: flex;
+    padding-bottom: 25vh;
+}
+
+.w1 {
+    width: 50%;
+    margin-left: 7vw;
+}
+
+.w2 {
+    width: 50%;
+    margin: 0 7vw;
+}
+
+.blockvisual {
+    position: relative;
+}
+
+.blockvisual .overlay {
+    opacity: 0;
+    position: absolute;
+    /* width: 40vw; */
+    width: 100%;
+    height: 55vh;
+    background-color: hsl(42, 55%, 47%, 0.5);
+    transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    margin: -3em;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+img.photo {
+    max-height: 60vh;
+    width: auto;
+}
+
+.blocksocial {
+    padding-top: 3.5vh;
+}
+
+.social {
+    display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.social img.logo {
+    height: 4vh;
+    padding-right: 2vw;
+}
+
+p.handles {
+    margin: 0;
+}
+
+/*PHABLET & MOVIL*/
+@media (min-width:0) and (max-width:900px) {
+    body {
+        background-color: white;
+        overflow-x: hidden;
+    }
+
+    .wrapper {
+        display: block;
+        /* margin:0 5vw;  */
+    }
+
+    .wrapper img {
+        margin: 0;
+    }
+
+    .w1 {
+        margin: 0;
+        width: 100%;
+    }
+
+    .w2 {
+        margin: 0;
+        width: 87%;
+        word-break: break-all;
+        /* flex-wrap: wrap; */
+        margin-left: 5vw;
+        margin-right: 5vw;
+        /* overflow-wrap: break-word; */
+    }
+
+    .blockvisual .overlay {
+        opacity: 1;
+        background-color: transparent;
+        margin: 0;
+        position: relative;
+        height: auto;
+    }
+
+    .overlay h2,
+    .blocksocial {
+        margin-left: 5vw;
+    }
+
+    .overlay h5 {
+        text-align: left;
+        margin-left: 5vw;
+    }
+
+    .overlay h5 {
+        margin-right: 5vw;
+    }
+
+    h2.title-overlay {
+        padding: 0;
+    }
+
+    h2.title-overlay,
+    h2.tit-section {
+        color: var(--ocre);
+        padding: 0.7em 0 0.5em;
+    }
+
+    .blocksocial {
+        padding-top: 0.1vh;
+    }
+
+    img.photo {
+        padding-top: 0.5em;
+        margin: 0;
+        overflow-x: hidden;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* TABLET Horizontal */
+@media (min-width: 1024px) and (max-width: 1200px) {
+
+    h2 {
+        color: var(--ocre);
+    }
+
+    .blockvisual .overlay {
+        opacity: 1;
+        background-color: transparent;
+        margin: 0;
+        position: relative;
+        height: auto;
+    }
+
+    h2.title-overlay {
+        padding: 0;
+    }
+}
+
+/*IPAD*/
+@media (min-width: 601px) and (max-width: 1200px) and (orientation: portrait) {
+
+    p.section {
+        width: 70%;
+    }
+
+    h2 {
+        color: var(--ocre);
+    }
+}

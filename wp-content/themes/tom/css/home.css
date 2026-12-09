@@ -1,0 +1,327 @@
+que be
+/*Real one*/
+
+:root {
+    --ochre-light: #DAC24B;
+    --ocre: #BB9236;
+    --brown: #866026;
+    --grey: #4E483A;
+    --white: white;
+}
+
+/*Cabecera home*/
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    color: var(--grey);
+}
+
+.title {
+    box-sizing: border-box;
+    position: absolute;
+    top: 57vh;
+    right: calc(50% - 27vmax);
+    margin-left: 10vmax;
+    margin-right: 10vmax;
+}
+
+.title h1 {
+    mix-blend-mode: difference;
+    font-family: 'IM Fell Great Primer SC', serif;
+    color: var(--ochre-light);
+    font-style: normal;
+    font-weight: normal;
+    font-size: clamp(0.4em, 4vmax, 5em);
+    line-height: 95%;
+    letter-spacing: 0.03em;
+    margin: 0;
+    padding: clamp(0.3em, 1vmax, .9em);
+    margin-bottom: 0.3em;
+    border: 0.07em solid var(--ochre-light);
+}
+
+.title h6 {
+    font-family: 'Raleway', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.2em;
+    line-height: 115%;
+    text-align: right;
+    margin: 0;
+    color: var(--grey);
+    /*opacity: 0.7;*/
+}
+
+.hero {
+    overflow: hidden;
+    margin-bottom: 7vw;
+}
+
+.hero img {
+    /*width:100vw;*/
+    position: relative;
+    z-index: -1;
+    max-height: 85vh;
+}
+
+/*Selector proyectos*/
+.menu-pro,
+.menu-single {
+    height: 52vh;
+    width: 85vw;
+    margin-bottom: 7vw;
+    margin-left: 7vw;
+}
+
+.portadas {
+    width: 40vw;
+}
+
+.titulos {
+    width: 25vw;
+    position: absolute;
+    right: 6vw;
+    padding: 0 3vw;
+    margin-top: -1.5em;
+    height: 52vh;
+    margin: 0;
+}
+
+.titulos.single {
+    position: absolute;
+    left: 6vw;
+}
+
+.titulos li {
+    list-style: none;
+    margin-bottom: 1.5em;
+    margin-top: 1.5em;
+}
+
+.titulos a {
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-size: clamp(1em, 2vmax, 2em);
+    line-height: 115%;
+    font-weight: 400;
+    color: var(--grey);
+    margin: 0;
+}
+
+.titulos.solo a {
+    color: var(--ocre);
+    mix-blend-mode: color-dodge;
+}
+
+.titulos.single a.titles.single:hover,
+a.titulos.single:focus,
+.titulos.single p:hover {
+    color: var(--ocre);
+    font-weight: bold;
+    padding-left: 15px;
+}
+
+/* .single a.titles:hover, .single a.titles:focus, .single p:hover{
+    mix-blend-mode: normal;
+    mix-blend-mode: color-dodge;
+    padding-left:15px;
+} */
+/* 
+.titulos a:active{
+    color: var(--brown);
+} */
+.cover-project {
+    overflow: hidden;
+    position: absolute;
+    height: 40vh;
+    width: 55vw;
+    /*max-width: 700px;*/
+    margin-right: 0;
+}
+
+.cover-project img {
+    width: 100%;
+    /*max-width:700px;
+    max-height: 50vh;*/
+}
+
+.hide {
+    display: none;
+}
+
+.show {
+    display: block;
+}
+
+.cover img {
+    /* max-height: 50vh; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+/*Menu_Projects Style*/
+.cabecera h1 {
+    margin: 0;
+    margin: 3vh;
+    text-align: center;
+    margin-bottom: 5vh;
+}
+
+.cabecera h1 a {
+    margin: 0;
+    font-family: 'IM Fell Great Primer SC', serif;
+    color: var(--grey);
+    font-style: normal;
+    font-weight: normal;
+    text-decoration: none;
+    font-size: clamp(1em, 3vmax, 3em);
+    line-height: 95%;
+    letter-spacing: 0.03em;
+    margin: 0;
+}
+
+.cabecera a:hover {
+    border-bottom: 4px solid var(--ocre);
+    color: var(--ocre);
+}
+
+.solo-projects {
+    margin: 0;
+    margin: 8vw 7vw 0;
+}
+
+.piedepagina.single div.nav-footer div.foot.home {
+    /*activa nav a home en footer*/
+    display: block;
+}
+
+.piedepagina.single div.nav-footer div.foot.project {
+    /*desactiva nav a projects en footer*/
+    display: none;
+}
+
+.piedepagina.page div.nav-footer div.foot.home {
+    /*desactiva nav a home en footer*/
+    display: none;
+}
+
+.single.titulos img {
+    display: none;
+}
+
+/* .single.titulos a{
+    padding:0;
+} */
+.single.titulos p {
+    margin: 0;
+}
+
+
+@media (min-width:0) and (max-width:768px) and (orientation: portrait) {
+
+    /*PHABLET & MOVIL*/
+    .menu-pro {
+        display: none;
+    }
+
+    .hero img {
+        left: -250vw;
+        max-height: 100vh;
+        height: 100vh;
+        width: auto;
+    }
+
+    .hero {
+        background-image: url(/wp-content/themes/tom/images/Daphne.jpg);
+        height: 100vh;
+        position: relative;
+        z-index: -1;
+        background-position: center;
+        background-size: cover;
+        margin: 0;
+    }
+
+    .title {
+        top: 40vh;
+        mix-blend-mode: difference
+    }
+
+    .title h6 {
+        color: var(--ochre-light);
+    }
+
+    .single a:hover,
+    .single a:focus,
+    .single p:hover {
+        padding: 0;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1200px) {
+
+    /*TABLET Horizontal*/
+    .menu-pro {
+        display: none;
+    }
+
+    .hero img {
+        max-height: 100vh;
+        height: 100vh;
+        width: auto;
+        left: -50vw;
+    }
+
+    .hero {
+        background-image: url(/portfolio/img/daphne.jpg);
+        height: 100vh;
+        position: relative;
+        z-index: -1;
+        background-position: center;
+        background-size: cover;
+        margin: 0;
+    }
+
+    .title {
+        top: 40vh;
+        mix-blend-mode: difference
+    }
+
+    .title h6 {
+        color: var(--ochre-light);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1200px) and (orientation: portrait) {
+
+    /*IPAD*/
+    /*.menu{
+        display: none;
+    }*/
+    .hero img {
+        left: -150vw;
+    }
+
+    .hero {
+        background-image: url(/wp-content/themes/tom/images/Daphne.jpg);
+        height: 100vh;
+        position: relative;
+        z-index: -1;
+        background-position: center;
+        background-size: cover;
+        margin: 0;
+    }
+
+    .title {
+        top: 40vh;
+        mix-blend-mode: difference
+    }
+
+    .single .solo-projects {
+        margin-top: 0;
+    }
+
+    .title h6 {
+        color: var(--ochre-light);
+    }
+}

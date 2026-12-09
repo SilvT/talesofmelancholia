@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# FTP backup dumps (14GB of FileZilla WordPress backups — not source)
+/filezilla/
+
+# Large generated/export archives and database dumps (exceed GitHub's 100MB limit)
+/simply-static-1-1796828902.zip
+/simply-static-1-1796828902/
+*.wpress
+*.sql
+*.tgz
+*.tar.gz
+_backup-before-link-fix.tgz
+
+# Safety net: never commit very large binaries
+# (git will still warn; keep real source out of these extensions)
