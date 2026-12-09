@@ -390,3 +390,8 @@ body.project{
     }
 }
     
+/* Wide screens: keep the poem box just above its "Words" button instead of off-screen */
+@media (min-width: 1201px) {
+  .poem-overlay { position: relative; }
+  .poem-overlay .su-spoiler-content { bottom: 100%; left: 0; margin-bottom: 5em; transform: translateX(23%); height: auto; min-height: 30vh; }
+}
