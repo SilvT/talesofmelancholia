@@ -1,18 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on 09/12/2026 at 15:09 by All in One SEO v4.4.0.1 - the original SEO plugin for WordPress. -->
-
-<?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	<sitemap>
-		<loc><![CDATA[/post-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2022-05-25T12:02:20+00:00]]></lastmod>
-	</sitemap>
-	<sitemap>
-		<loc><![CDATA[/page-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2021-06-17T18:05:27+00:00]]></lastmod>
-	</sitemap>
-	<sitemap>
-		<loc><![CDATA[/category-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2022-05-25T12:02:20+00:00]]></lastmod>
-	</sitemap>
-</sitemapindex>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://talesofmelancholia.com/</loc></url>
+  <url><loc>https://talesofmelancholia.com/about/</loc></url>
+  <url><loc>https://talesofmelancholia.com/projects/</loc></url>
+  <url><loc>https://talesofmelancholia.com/the-new-romantics/</loc></url>
+  <url><loc>https://talesofmelancholia.com/anxiety/</loc></url>
+  <url><loc>https://talesofmelancholia.com/conceptual/</loc></url>
+  <url><loc>https://talesofmelancholia.com/among-the-leaves/</loc></url>
+</urlset>
